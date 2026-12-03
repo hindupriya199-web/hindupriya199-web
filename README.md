@@ -1,9 +1,9 @@
-
-# Hi, I'm P M Hindu Priya 👋
-
 <p align="center">
-  <img src="github-profile-banner.jpg" alt="P M Hindu Priya - Data Analytics Banner" width="100%">
+  <img src="./github-profile-banner.jpg"
+       alt="P M Hindu Priya - Data Analyst"
+       width="100%">
 </p>
+# Hi, I'm P M Hindu Priya 👋
 
 ### Aspiring Data Analyst | Excel | SQL | Power BI | Tableau | Python
 
