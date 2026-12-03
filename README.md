@@ -21,7 +21,7 @@ I'm interested in Data Analytics and enjoy working with data to discover insight
 
 SQL-based analysis of sales, customers, products, inventory, deliveries and payments.
 
-[View Project](https://github.com/hindupriya199-web)
+[View SQL Project](https://github.com/hindupriya199-web/frosty-wheels-sql-analysis)
 
 **2. Frosty Wheels – Power BI Dashboard**
 
