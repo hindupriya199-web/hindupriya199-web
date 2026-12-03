@@ -2,7 +2,7 @@
 
 # Hi, I'm P M Hindu Priya 👋
 
-### Aspiring Data Analyst | Excel | SQL | Power BI | Tableau | Python
+### Data Analyst  | Excel | SQL | Power BI | Tableau | Python
 
 Welcome to my GitHub profile! ✨
 
